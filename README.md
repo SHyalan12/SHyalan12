@@ -7,11 +7,11 @@ Currently pursuing a dual degree in Data Science and Finance at Boston Universit
 
 More about me: **[hongyaoshao.com](https://hongyaoshao.com/)** · [LinkedIn](https://www.linkedin.com/in/hongyaoshao)
 
-### Projects
+### Project Work
 
 **[LLM Idea Space](https://github.com/SHyalan12/llm-idea-space)** compares the ideas LLMs generate from English and Chinese prompts, using four models and 6,000 generated ideas. **[Audio Emotion Recognition](https://github.com/SHyalan12/Emotion-Recognition-from-Audio-Using-CNN-Based-Spectrogram)** classifies emotions in speech and song with a CNN trained on spectrograms. **[US Highway Network](https://github.com/SHyalan12/US_Highway_Structure)** models the US highway system as a graph in Rust to find the best-connected states.
 
-Other projects were done with organizations and research groups, so their repositories are private.
+Other projects were done with organizations and research groups, private due to restrictions.
 
 ### Tools
 
